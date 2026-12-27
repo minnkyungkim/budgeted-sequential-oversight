@@ -1,0 +1,26 @@
+{
+  "python": "3.14.3 (v3.14.3:323c59a5e34, Feb  3 2026, 11:41:37) [Clang 16.0.0 (clang-1600.0.26.6)]",
+  "numpy": "2.5.2",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "wall_seconds": 84.8330650839489,
+  "paid_api_cost": 0,
+  "replay_fixed_members": false,
+  "thread_environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1"
+  },
+  "files_sha256": {
+    "config.json": "d1c6c524d59244a789fccd3949136c6fbcda5f599a51f8b73d386fc8fabf3588",
+    "development.json": "5818acefe525c1b834c56462f5f9adc523d74193ed4314a51057373c80a7a582",
+    "metrics.csv": "0f4ae69c1ac8d3aefca5b45f968f1fc7eea991ade46a1c1838cd746ee69611bd",
+    "training.jsonl": "aba0783fa2af39e89e0cd8dd854b27ac00e3138abbd67addcab1703672e677ae",
+    "selection.json": "15e88a48476d029756dcef8bb62c2cd86d8db2f137400320f2598a8ea9c9fda3"
+  },
+  "original_code_sha256": {
+    "strong_controls.py": "a50d4f5e420b41fbbede479b4c3c42fbd613ebf91321b87ab9fc688b97f4736e",
+    "approximation.py": "da686ef43fa98a2f66165e6d4d8ad9b5fe86de52ea9b7ac09028d0b224848909",
+    "pilot.py": "a103faf964d7f28016d50833774bd22a0ed7015e5acedf94810dc89a1fea3c58"
+  }
+}

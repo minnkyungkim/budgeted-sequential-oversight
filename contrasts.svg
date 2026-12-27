@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 320" width="860" height="320" role="img" aria-labelledby="title desc">
+<title id="title">BSO utility minus baseline utility</title>
+<desc id="desc">BSO gains against linear-budget and tabular models and loses against budgetwise and kernel models.</desc>
+<rect width="860" height="320" fill="#f5f8fc" rx="12"/>
+<g font-family="Arial, sans-serif" fill="#152b46">
+<text x="26" y="35" font-size="21" font-weight="700" text-anchor="start">Mean utility difference from each baseline</text>
+<text x="26" y="59" font-size="14" font-weight="400" text-anchor="start">BSO minus comparator   /   95% paired bootstrap intervals   /   20 held-out seeds</text>
+<path d="M220.0 81 V245" stroke="#dce4ee" stroke-width="1.5"/>
+<text x="220.0" y="266" font-size="13" font-weight="400" text-anchor="middle">-0.02</text>
+<path d="M340.0 81 V245" stroke="#dce4ee" stroke-width="1.5"/>
+<text x="340.0" y="266" font-size="13" font-weight="400" text-anchor="middle">-0.01</text>
+<path d="M460 81 V245" stroke="#516580" stroke-width="1.5"/>
+<text x="460" y="266" font-size="13" font-weight="400" text-anchor="middle">0</text>
+<path d="M580.0 81 V245" stroke="#dce4ee" stroke-width="1.5"/>
+<text x="580.0" y="266" font-size="13" font-weight="400" text-anchor="middle">+0.01</text>
+<path d="M700.0 81 V245" stroke="#dce4ee" stroke-width="1.5"/>
+<text x="700.0" y="266" font-size="13" font-weight="400" text-anchor="middle">+0.02</text>
+<text x="26" y="108" font-size="15" font-weight="400" text-anchor="start">RBF kernel FQI</text>
+<path d="M287.6593981091832 103 H326.2039981807959" stroke="#b94a22" stroke-width="4" stroke-linecap="round"/>
+<circle cx="306.53989764886035" cy="103" r="7" fill="#b94a22" stroke="white" stroke-width="1.5"/>
+<text x="828" y="108" font-size="15" font-weight="700" text-anchor="end">-0.012788</text>
+<text x="26" y="148" font-size="15" font-weight="400" text-anchor="start">Budgetwise FQI</text>
+<path d="M435.5771301458665 143 H454.8899770249743" stroke="#b94a22" stroke-width="4" stroke-linecap="round"/>
+<circle cx="445.43246210194894" cy="143" r="7" fill="#b94a22" stroke="white" stroke-width="1.5"/>
+<text x="828" y="148" font-size="15" font-weight="700" text-anchor="end">-0.001214</text>
+<text x="26" y="188" font-size="15" font-weight="400" text-anchor="start">Linear-budget FQI</text>
+<path d="M534.140240149909 183 H568.6522102310238" stroke="#11685f" stroke-width="4" stroke-linecap="round"/>
+<circle cx="551.5771047285725" cy="183" r="7" fill="#11685f" stroke="white" stroke-width="1.5"/>
+<text x="828" y="188" font-size="15" font-weight="700" text-anchor="end">+0.007631</text>
+<text x="26" y="228" font-size="15" font-weight="400" text-anchor="start">Tabular FQI</text>
+<path d="M625.6672938956942 223 H662.763669549103" stroke="#11685f" stroke-width="4" stroke-linecap="round"/>
+<circle cx="643.7199974161931" cy="223" r="7" fill="#11685f" stroke="white" stroke-width="1.5"/>
+<text x="828" y="228" font-size="15" font-weight="700" text-anchor="end">+0.015310</text>
+<text x="220" y="296" font-size="14" font-weight="700" text-anchor="start">Favors comparator</text>
+<text x="700" y="296" font-size="14" font-weight="700" text-anchor="end">Favors BSO</text>
+</g></svg>

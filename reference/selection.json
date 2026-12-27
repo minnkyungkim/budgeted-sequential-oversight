@@ -1,0 +1,78 @@
+{
+  "selected": {
+    "bso": {
+      "2": {
+        "width": 20,
+        "ridge": 0.0001
+      },
+      "8": {
+        "width": 20,
+        "ridge": 0.1
+      },
+      "32": {
+        "width": 20,
+        "ridge": 0.1
+      }
+    },
+    "direct_linear": {
+      "2": {
+        "width": 20,
+        "ridge": 0.1
+      },
+      "8": {
+        "width": 20,
+        "ridge": 0.1
+      },
+      "32": {
+        "width": 20,
+        "ridge": 0.1
+      }
+    },
+    "direct_budgetwise": {
+      "2": {
+        "width": 20,
+        "ridge": 0.1
+      },
+      "8": {
+        "width": 20,
+        "ridge": 0.1
+      },
+      "32": {
+        "width": 20,
+        "ridge": 0.1
+      }
+    },
+    "direct_kernel": {
+      "2": {
+        "scale": 0.5,
+        "ridge": 0.1
+      },
+      "8": {
+        "scale": 0.5,
+        "ridge": 0.1
+      },
+      "32": {
+        "scale": 0.5,
+        "ridge": 0.1
+      }
+    },
+    "tabular": {
+      "2": {},
+      "8": {},
+      "32": {}
+    }
+  },
+  "best_direct_by_n": {
+    "2": "direct_kernel",
+    "8": "direct_kernel",
+    "32": "direct_kernel"
+  },
+  "search_cpu_seconds": {
+    "bso": 0.688913,
+    "direct_linear": 0.7068810000000001,
+    "direct_budgetwise": 0.6173670000000002,
+    "direct_kernel": 0.6027740000000001,
+    "tabular": 0.06182599999999994
+  },
+  "selection": "Mean exact B=2 utility on all development families; single-fit tuning, frozen before test"
+}

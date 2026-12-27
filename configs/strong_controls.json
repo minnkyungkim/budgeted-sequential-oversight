@@ -1,0 +1,23 @@
+{
+  "protocol": "strong-controls-cpu-budget-v1",
+  "horizon": 8,
+  "states": 48,
+  "observation_dims": 6,
+  "budgets": [0, 2, 8],
+  "samples_per_cell": [2, 8, 32],
+  "development_seeds": [20, 21, 22, 23, 24],
+  "test_seeds": [100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119],
+  "regimes": ["simple_help", "complex_help", "no_help"],
+  "methods": ["bso", "direct_linear", "direct_budgetwise", "direct_kernel", "tabular"],
+  "widths": [20, 40, 60],
+  "kernel_scales": [0.5, 1.0, 2.0],
+  "ridges": [0.0001, 0.01, 0.1],
+  "cpu_budgets_seconds": [0.02, 0.06],
+  "search_cpu_cap_seconds_per_method": 30.0,
+  "max_ensemble_members": 256,
+  "intervention_penalty": 0.02,
+  "bootstrap_seed": 9182,
+  "bootstrap_replicates": 20000,
+  "primary": "B=2, n=2, 0.06 CPU seconds; average simple_help and complex_help within each held-out seed; BSO versus four baselines, Holm adjusted paired sign-flip tests",
+  "gate": "Positive utility difference versus the development-selected strongest direct baseline, at least 10 percent relative oracle regret reduction, positive descriptive CI, and no compute-cap violation; supportive only within this synthetic family"
+}
