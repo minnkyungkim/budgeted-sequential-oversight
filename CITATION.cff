@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite the software and specify the study and commit used."
+title: "Budgeted Sequential Oversight"
+type: software
+authors:
+  - family-names: Kim
+    given-names: Minnkyung
+repository-code: "https://github.com/minnkyungkim/budgeted-sequential-oversight"

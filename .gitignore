@@ -12,3 +12,6 @@ __pycache__/
 *.key
 .ruff_cache/
 .pytest_cache/
+**/spend.json
+studies/**/*.jsonl
+results/04_alfworld/*.jsonl

@@ -1,0 +1,6 @@
+alfworld==0.4.2
+numpy>=2.0
+scikit-learn>=1.5
+anthropic>=1.0
+
+scipy>=1.13

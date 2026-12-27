@@ -1,0 +1,34 @@
+tasks=134 groups=47 seeds=3
+continue   succ 24.6 [16.8,32.8]  C 0.00  stop 0.0  helper 0.00  steps 42.8
+free       succ 20.9 [14.1,28.3]  C 0.00  stop 53.0  helper 0.00  steps 36.6
+periodic   succ 48.3 [39.2,57.3]  C 1.64  stop 0.0  helper 1.64  steps 35.8
+threshold  succ 42.3 [33.6,51.2]  C 1.64  stop 0.0  helper 1.64  steps 37.2
+greedy     succ 41.3 [32.6,50.2]  C 1.82  stop 40.0  helper 1.82  steps 28.8
+fqi        succ 47.5 [37.8,57.0]  C 1.77  stop 27.6  helper 1.77  steps 31.4
+bso        succ 46.3 [38.2,54.5]  C 1.73  stop 35.1  helper 1.73  steps 30.0
+paired BSO - X (pp), two-sided bootstrap p, Holm over continue/threshold/greedy/fqi
+  vs continue  +21.6 [+12.9,+30.2] p=0.0000 holm=0.0000
+  vs threshold +4.0 [-2.5,+10.3] p=0.2156 holm=0.4312
+  vs greedy    +5.0 [-0.7,+10.6] p=0.0872 holm=0.2616
+  vs fqi       -1.2 [-8.3,+5.8] p=0.7326 holm=0.7326
+  vs periodic  -2.0 [-8.4,+4.5] p=0.5658 (descriptive)
+  vs free      +25.4 [+17.5,+33.1] p=0.0000 (descriptive)
+  fqi-greedy +6.2 [+0.2,+12.6]
+by task type (success %): n continue free periodic threshold greedy fqi bso
+  look_at_obj_in_light          18  44.4  38.9  98.1  90.7  90.7  96.3  96.3
+  pick_and_place_simple         24  44.4  31.9  68.1  55.6  48.6  69.4  50.0
+  pick_clean_then_place_in_recep  31   6.5   2.2  40.9  26.9  33.3  41.9  40.9
+  pick_cool_then_place_in_recep  21   3.2   4.8  33.3  42.9  36.5  46.0  38.1
+  pick_heat_then_place_in_recep  23  33.3  30.4  30.4  21.7  24.6  23.2  30.4
+  pick_two_obj_and_place        17  23.5  27.5  23.5  27.5  21.6   9.8  29.4
+  free: succ|not stopped 44.4 (n=189); mean env steps at stop 37.1
+  greedy: succ|not stopped 68.9 (n=241); mean env steps at stop 34.6
+  fqi: succ|not stopped 65.6 (n=291); mean env steps at stop 40.2
+  bso: succ|not stopped 71.3 (n=261); mean env steps at stop 36.4
+  continue-only success on (game,seed) where bso stopped: 15.6% (n=141)
+calib (n, k succ, CP 95% interval, stop, C)
+  greedy n=120 k=52 43.3 [34.3,52.7] stop 39.2 C 1.71
+  fqi n=120 k=55 45.8 [36.7,55.2] stop 25.0 C 1.73
+  bso n=120 k=61 50.8 [41.6,60.1] stop 22.5 C 1.62
+train transitions 4191 branch rows 2059 actions Counter({0: 3210, 1: 584, 2: 397})
+behaviour-episode win rate 0.29

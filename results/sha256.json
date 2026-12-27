@@ -1,0 +1,16 @@
+{
+  "results/01_synthetic/a.csv": "452bb8fe0fade8e8644f227c264584d8310333ab1a91dedde3bce29e0295724b",
+  "results/01_synthetic/b.csv": "9d6148bf378d55ea36f0ff75c2e576c0583510b39cf29c6325ac59a5704e3f31",
+  "results/01_synthetic/learning_curves.md": "b5112ba7ca16bc2396f3968d3dfdec4ddbc8961f9fdb856ad02acd1110bd4e24",
+  "results/01_synthetic/paired_bso_minus_fqi.md": "769b942a17fc9ee917eae28a4f20c347a7cfa22d7b988f872ea8dbb4ab1052cd",
+  "results/01_synthetic/table1.md": "94afa64fffe3507774e8976fff6e2cec57bb3136d3821da257f42d02bdc6919c",
+  "results/03_mechanism_analysis/contrasts.csv": "4eeb043a156bf9989e2ed1387cee2c60ab4c6d4f343ab2431d2ffaa23d4c5e99",
+  "results/03_mechanism_analysis/extra.csv": "053a55508abd221ec2e669a39fc9521b3ccd11a7d1a116581679a42accc35112",
+  "results/03_mechanism_analysis/means.csv": "1c0aedd8bc3156fa9685b51dcd30885e189206758bb69d050345348d387b2c63",
+  "results/03_mechanism_analysis/stability.csv": "e698d794046d36857827169436479e1589f345c77ab304bc753de041f0f0227f",
+  "results/03_mechanism_analysis/stability_summary.csv": "f3258cbffec3086b7323f407d85c0037878fb0e42f9bcf1c3eb0560d298f9aab",
+  "results/03_mechanism_analysis/stage2.csv": "cce5ffa838755c48f2299438698483604a4483102d3d99149ee82fbedc2a8f17",
+  "results/03_mechanism_analysis/stage3.csv": "13d13b99d3ed57afeed18cd87df787127d0a9450ae906a75b86bc31bdaecd4a4",
+  "results/03_mechanism_analysis/stage4.csv": "c1c55e895e9aa8b70a9d755e94fb0157e6d4403b7a4011972a8214ce058fbfad",
+  "results/04_alfworld/summary.txt": "c7565b4d1c684dabb144c5a74b846b19ebfb59169cb6180a555d67d6f95c502e"
+}
